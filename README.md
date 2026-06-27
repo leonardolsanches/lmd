@@ -1,17 +1,27 @@
 # LMD Family Suite
 
-Sistema de gerenciamento de processos da Lei da Memória Democrática (Lei 20/2022).
+Sistema completo para gerenciamento de processos da Lei da Memória Democrática (Lei 20/2022).
 
-## Recursos
+## Funcionalidades
 
-- GED
+- Gestão documental (GED)
 - Genealogia
-- Timeline
+- Linha do tempo
 - OCR
 - IA Local (Qwen)
-- PostgreSQL
-- pgvector
+- PostgreSQL + pgvector
 - Dashboard
 - Consulados
+- Controle financeiro
+- Checklist documental
 
-Projeto desenvolvido por Leonardo Lima Sanches.
+## Tecnologias
+
+- Node.js
+- Express
+- PostgreSQL
+- Bootstrap
+- PM2
+- Nginx
+- Docker (opcional)
+
